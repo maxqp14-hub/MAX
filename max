@@ -1,0 +1,15 @@
+# Crea un archivo llamado: render.yaml
+services:
+  - type: web
+    name: n8n-crm-roofing
+    env: docker
+    plan: free
+    docker:
+      web: n8nio/n8n
+    envVars:
+      - key: N8N_BASIC_AUTH_ACTIVE
+        value: "true"
+      - key: N8N_BASIC_AUTH_USER
+        value: "admin"
+      - key: N8N_BASIC_AUTH_PASSWORD
+        generateValue: true
